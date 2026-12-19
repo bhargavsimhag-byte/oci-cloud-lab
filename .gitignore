@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan
+.terraform.tfstate.lock.info
+*.pem
+*.key
+*.log
+.oci/
+.env
+.env.*
+.terraformrc
+terraform.rc
